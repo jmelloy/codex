@@ -34,7 +34,7 @@ dependencies = [
     "numpy>=2.4.6",
     "taskiq>=0.13.0",
     "taskiq-redis>=1.2.4",
-    "redis[hiredis]>=8.1.0",
+    "redis[hiredis]>=8.2.0",
     "typst>=0.15.2",
     "sqlalchemy[asyncio]>=2.1.9",
 ]

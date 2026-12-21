@@ -50,7 +50,7 @@ dev = [
     "pytest-cov>=7.1.0",
     "ruff>=0.17.7",
     "black>=26.10.1",
-    "mypy>=2.4.1",
+    "mypy>=2.5.0",
     "greenlet>=3.5.6",
 ]
 

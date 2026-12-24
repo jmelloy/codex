@@ -36,7 +36,7 @@ dependencies = [
     "taskiq-redis>=1.2.4",
     "redis[hiredis]>=8.2.0",
     "typst>=0.15.2",
-    "sqlalchemy[asyncio]>=2.1.9",
+    "sqlalchemy[asyncio]>=2.1.10",
 ]
 
 [project.optional-dependencies]
